@@ -1,0 +1,15 @@
+instrument,string_low_to_high,sounding_note,midi,frequency_hz,reference_low,reference_high,hkco_low,hkco_high,hkco_extreme_high
+erhu,1,D4,62,293.665,D4,D6,D4,D6,A6
+erhu,2,A4,69,440.000,D4,D6,D4,D6,A6
+pipa,1,A2,45,110.000,A2,A4,A2,E6,
+pipa,2,D3,50,146.832,A2,A4,A2,E6,
+pipa,3,E3,52,164.814,A2,A4,A2,E6,
+pipa,4,A3,57,220.000,A2,A4,A2,E6,
+zhongruan,1,G2,43,97.999,G2,G4,G2,B4,A5
+zhongruan,2,D3,50,146.832,G2,G4,G2,B4,A5
+zhongruan,3,G3,55,195.998,G2,G4,G2,B4,A5
+zhongruan,4,D4,62,293.665,G2,G4,G2,B4,A5
+liuqin,1,G3,55,195.998,G3,G5,G3,A6,
+liuqin,2,D4,62,293.665,G3,G5,G3,A6,
+liuqin,3,G4,67,391.995,G3,G5,G3,A6,
+liuqin,4,D5,74,587.330,G3,G5,G3,A6,

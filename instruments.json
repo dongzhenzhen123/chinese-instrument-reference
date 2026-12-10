@@ -1,0 +1,100 @@
+[
+  {
+    "id": "erhu",
+    "name": "Erhu",
+    "chinese": "二胡",
+    "family": "bowed",
+    "variant": "common two-string modern erhu",
+    "open_strings": [
+      "D4",
+      "A4"
+    ],
+    "reference_span": [
+      "D4",
+      "D6"
+    ],
+    "note": "Sounding pitch. Open inner string first. Upper playing range varies with the player.",
+    "reference": "https://en.wikipedia.org/wiki/Erhu",
+    "hkco_sounding_range": [
+      "D4",
+      "D6"
+    ],
+    "hkco_extreme_upper": "A6",
+    "range_source": "https://www.hkco.org/uploads/docs/682542ced6d771.pdf"
+  },
+  {
+    "id": "pipa",
+    "name": "Pipa",
+    "chinese": "琵琶",
+    "family": "plucked",
+    "variant": "four-string modern concert pipa",
+    "open_strings": [
+      "A2",
+      "D3",
+      "E3",
+      "A3"
+    ],
+    "reference_span": [
+      "A2",
+      "A4"
+    ],
+    "note": "Common tuning in ascending sounding pitch. Other historical and regional tunings exist.",
+    "reference": "https://en.wikipedia.org/wiki/Pipa",
+    "hkco_sounding_range": [
+      "A2",
+      "E6"
+    ],
+    "hkco_extreme_upper": null,
+    "range_source": "https://www.hkco.org/uploads/docs/682542ced6d771.pdf"
+  },
+  {
+    "id": "zhongruan",
+    "name": "Zhongruan",
+    "chinese": "中阮",
+    "family": "plucked",
+    "variant": "four-string medium ruan, G tuning",
+    "open_strings": [
+      "G2",
+      "D3",
+      "G3",
+      "D4"
+    ],
+    "reference_span": [
+      "G2",
+      "G4"
+    ],
+    "note": "Open strings in ascending sounding pitch. Other ruan sizes and tunings require their own profile.",
+    "reference": "https://en.wikipedia.org/wiki/Zhongruan",
+    "hkco_sounding_range": [
+      "G2",
+      "B4"
+    ],
+    "hkco_extreme_upper": "A5",
+    "range_source": "https://www.hkco.org/uploads/docs/682542ced6d771.pdf"
+  },
+  {
+    "id": "liuqin",
+    "name": "Liuqin",
+    "chinese": "柳琴",
+    "family": "plucked",
+    "variant": "modern four-string liuqin",
+    "open_strings": [
+      "G3",
+      "D4",
+      "G4",
+      "D5"
+    ],
+    "reference_span": [
+      "G3",
+      "G5"
+    ],
+    "note": "Modern four-string orchestral tuning. Earlier models have different string counts.",
+    "reference": "https://en.wikipedia.org/wiki/Liuqin",
+    "hkco_sounding_range": [
+      "G3",
+      "A6"
+    ],
+    "hkco_extreme_upper": null,
+    "range_source": "https://www.hkco.org/uploads/docs/682542ced6d771.pdf"
+  }
+]
