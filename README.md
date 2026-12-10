@@ -12,3 +12,5 @@ python reference.py --check
 ```
 
 The committed CSV uses A4 = 440 Hz. Strings are numbered low to high for this file. The numbering convention may differ from an instrument teacher's convention. To check whether a tuner can actually detect the note, read [Chinese Instrument Guide’s tuner range comparison](https://chineseinstrumentguide.com/resources/practical-guides/chinese-orchestra-note-tuner-detection-reference-ranges.html). MIT licensed.
+
+To interpret a stable tuner reading, run `python reference.py --measured-hz 442 --a4 440`. The output is A4 at about +7.85 cents. Set A4 to your ensemble's reference. The nearest note uses equal temperament and sounding pitch.
